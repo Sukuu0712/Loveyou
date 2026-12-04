@@ -1,6 +1,6 @@
 # Multilingual Love Heart ❤️
 
-A generative typographic art experiment in Python that renders a heart silhouette composed of "I love you" in 21 different languages, featuring smooth floating animations and a subtle shimmering effect.
+A generative typographic art experiment in Python that renders a heart silhouette composed of "I love you" in 20 different languages, featuring smooth floating animations and a subtle shimmering effect.
 
 <img width="1302" height="752" alt="WhatsApp Image 2026-10-09 at 09 53 02" src="https://github.com/user-attachments/assets/6c2ccffe-f46d-4b2f-9430-36a6a5739beb" />
 
